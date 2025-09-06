@@ -1,0 +1,33 @@
+{
+  "name": "farcaster-sudoku-miniapp",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "deploy:contract": "hardhat run scripts/deploy.ts --network base_sepolia",
+    "grant:signer": "hardhat run scripts/grant-signer.ts --network base_sepolia"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "viem": "2.9.1",
+    "wagmi": "2.10.3",
+    "@tanstack/react-query": "^5.56.2",
+    "@farcaster/miniapp-sdk": "^0.2.0",
+    "@farcaster/miniapp-wagmi-connector": "^0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "5.4.5",
+    "@types/node": "20.12.12",
+    "@types/react": "18.2.79",
+    "@types/react-dom": "18.2.25",
+    "hardhat": "^2.22.8",
+    "@nomicfoundation/hardhat-viem": ">=1.0.1",
+    "ts-node": "10.9.2",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5"
+  }
+}
